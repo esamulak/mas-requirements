@@ -1,0 +1,9 @@
+mas:
+  endpoints:
+    response-timeout: 5000
+    response-error:
+      error-code-pattern: '^MASERR-\d{4}[BT]$'
+  services:
+    readiness:
+      timeout: 60000
+      poll-interval: 1000
