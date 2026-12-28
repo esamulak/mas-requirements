@@ -36,8 +36,6 @@ Modular Automotive System (MAS) is a remote vehicle diagnostics service that inf
 
 ##### US-0002
 
-AS A Diagnostic Engineer,
-
-I WANT to see a vehicle's ignition status remotely,
-
+AS A Diagnostic Engineer,  
+I WANT to see a vehicle's ignition status remotely,  
 SO THAT I know if it is ready for diagnosis.
